@@ -1,4 +1,4 @@
-Here list all the songs tested using the PA-CEQ preset with the XDA Preset with the XDA Preset with and without the use of Bass and Treble. Please note song differences differ by person to person and from me to another user and bitrate. MP3's tested are at 320kbps. Normal Mode and Apple DAC presets are not affected by this.
+Here list all the songs tested while doing PA-CEQ. Please note song differences differ by person to person and bitrate. MP3's tested are at 320kbps.
 
 ## Alternative
 - Natural - Imagine Dragons (MP3)
@@ -9,9 +9,14 @@ Here list all the songs tested using the PA-CEQ preset with the XDA Preset with 
 ## Electronic
 - Here With Me - Marshmello (MP3)
 
+## Folk?
+- Soviet National Anthem - The Red Army Choir (MP3) [Cause]
+
 ## Latino
 - Despacito - Luis Fonsi (MP3)
 - Despacito (Remix) - Luis Fonsi (MP3)
+- Amor Prohibido - Selena (MP3)
+- De Rodillas te Pido - Alegres de La Sierra (MP3)
 
 ## Metal
 - Day & Night - OK Goodnight (MP3)
@@ -34,6 +39,8 @@ Here list all the songs tested using the PA-CEQ preset with the XDA Preset with 
 - Run Away (Radio Edit) - Sunstroke Project (MP3)
 - Same Old Love - Selena Gomez (MP3)
 - Youngblood - 5 Seconds of Summer (MP3)
+- positions - Ariana Grande (FLAC)
+- Touch It - Ariana Grande (MP3)
 
 ## Rap
 - Better Now - Post Malone (MP3)
@@ -50,7 +57,7 @@ Here list all the songs tested using the PA-CEQ preset with the XDA Preset with 
 - crossing field - LiSA (MP3)
 - Die - Casey Lee Williams (MP3)
 - Divide - Jeff Williams (FLAC)
-- fantastic dreamer - Machico (MP3) [Not on Google Play. Ripped via CD]
+- fantastic dreamer - Machico (MP3)
 - Fear - Jeff Williams (MP3)
 - IGNITE - Eir Aoi (MP3)
 - Ignite - Jeff Williams (FLAC)
